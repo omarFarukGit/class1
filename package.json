@@ -1,0 +1,19 @@
+{
+  "name": "class_1",
+  "version": "1.0.0",
+  "description": "```\r  ১। কিভাবে একটা সার্ভার তৈরি করা যায় ।\r ```\r ```\r ২। nodomon pakage এর ব্যবহার\r ```\r ```\r ৩।  common.js  থেকে  es6.module এবং es6.module  থেকে  common.js   type change করা। \r ```\r ```\r ৪। dotenv pakage and file setup\r ```",
+  "type": "module",
+  "main": "sever.js",
+  "scripts": {
+    "start": "nodemon sever.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "nodemon": "^3.1.11"
+  }
+}
